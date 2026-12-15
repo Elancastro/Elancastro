@@ -15,6 +15,8 @@ Mantengo un entorno real con el que practico como si fuera una pequeña empresa:
 - **Intune**: inscripción y cumplimiento de dispositivos y directivas
 - Registro de cada cambio (qué, por qué y para qué) como en un entorno de producción
 
+📂 **Documentación del laboratorio:** [m365-workspace-lab](https://github.com/Elancastro/m365-workspace-lab) — qué se configuró en cada tenant, por qué y para qué.
+
 ## 🛠️ Tecnologías
 
 `Microsoft 365` `Entra ID` `Exchange Online` `Intune` `AirWatch` `Teams` `SharePoint` `Google Workspace` `Windows / Windows Server` `Active Directory` `VMware` `Hyper-V` `macOS` `Redes` `DNS` `ITSM` `PowerShell` `Bash`
